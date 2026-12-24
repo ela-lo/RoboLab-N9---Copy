@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RoboLab N9-ის აქტივობები, მიმართულებები და სასწავლო ეტაპები.">
+  <title>აქტივობები — RoboLab N9</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">გადასვლა მთავარ შინაარსზე</a>
+
+  <!-- ======================== საერთო ჰედერი ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="RoboLab N9 — მთავარი გვერდი">
+        <img
+          class="brand-logo"
+          src="images/logo/რობოლაბის ტექნოლოგიური ემბლემა.png"
+          alt="RoboLab N9 ლოგო"
+          width="1254"
+          height="1254"
+          decoding="async"
+        >
+        <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="ნავიგაციის გახსნა"
+      >
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="მთავარი ნავიგაცია">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">მთავარი</a></li>
+          <li><a class="nav-link" href="about.html">ჩვენ შესახებ</a></li>
+          <li><a class="nav-link is-active" href="activities.html" aria-current="page">აქტივობები</a></li>
+          <li><a class="nav-link" href="projects.html">პროექტები</a></li>
+          <li><a class="nav-link" href="gallery.html">გალერეა</a></li>
+          <li><a class="nav-link nav-link--contact" href="contact.html">კონტაქტი</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== გვერდის სათაური ======================== -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <div>
+          <span class="section-index"><span class="index-badge">02</span>აქტივობები</span>
+          <h1 class="page-hero-title" id="page-title">სასწავლო მიმართულებები და პრაქტიკული სესიები</h1>
+        </div>
+        <p class="page-hero-lead">
+          კატეგორიების მიხედვით დაჯგუფებული ძირითადი მიმართულებები და თანმიმდევრული სასწავლო ეტაპები.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================== კატეგორიების მიხედვით აქტივობები ======================== -->
+    <section class="section section--tinted" aria-labelledby="directions-title">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index"><span class="index-badge">01</span>კატეგორიები</span>
+            <h2 class="section-title" id="directions-title">ძირითადი აქტივობები</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="აქტივობების ფილტრი" data-filter-target="activities-grid">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">ყველა</button>
+            <button class="filter-btn" type="button" data-filter="robotics" aria-pressed="false">რობოტიკა</button>
+            <button class="filter-btn" type="button" data-filter="coding" aria-pressed="false">პროგრამირება</button>
+            <button class="filter-btn" type="button" data-filter="electronics" aria-pressed="false">ელექტრონიკა</button>
+            <button class="filter-btn" type="button" data-filter="workshop" aria-pressed="false">ვორქშოპები</button>
+          </div>
+        </div>
+
+        <!-- ჩასანაცვლებელი: შეცვალეთ [დონე] და [განრიგი] კლუბის რეალური მონაცემებით -->
+        <div class="activities-grid" id="activities-grid">
+          <article class="activity-card reveal" data-category="robotics">
+            <div class="activity-top">
+              <span class="activity-number">01</span>
+              <span class="activity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M6 19h12M9 19v-4l6-6 3 3-3 3" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="8" cy="8" r="1.1" fill="var(--color-yellow)"/>
+                  <path d="M10.5 8H15" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="activity-title">რობოტიკა და მექანიკა</h3>
+            <p class="activity-text">
+              კონსტრუქციების დაპროექტება, აწყობა, მექანიკური გადაცემების გაცნობა და მოძრაობის საბაზისო პრინციპები.
+            </p>
+            <p class="activity-meta">დონე: [დონე] · განრიგი: [განრიგი]</p>
+          </article>
+
+          <article class="activity-card reveal" data-category="coding">
+            <div class="activity-top">
+              <span class="activity-number">02</span>
+              <span class="activity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5" width="18" height="14" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M8 10l-2 2 2 2M13 14l2-4M16 10l2 2-2 2" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="10.5" y="13.5" width="2" height="2" fill="var(--color-yellow)"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="activity-title">პროგრამირება და ავტომატიზაცია</h3>
+            <p class="activity-text">
+              ალგორითმული აზროვნება, სენსორებიდან მიღებული მონაცემების დამუშავება და მართვის ლოგიკის შექმნა.
+            </p>
+            <p class="activity-meta">დონე: [დონე] · განრიგი: [განრიგი]</p>
+          </article>
+
+          <article class="activity-card reveal" data-category="electronics">
+            <div class="activity-top">
+              <span class="activity-number">03</span>
+              <span class="activity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="7" y="7" width="10" height="10" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="10.25" y="10.25" width="3.5" height="3.5" fill="var(--color-yellow)"/>
+                  <path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="activity-title">ელექტრონიკა და მიკროკონტროლერები</h3>
+            <p class="activity-text">
+              წრედების აწყობა, საბაზისო გაზომვები, მიკროკონტროლერების ინტეგრაცია და პროტოტიპების ტესტირება.
+            </p>
+            <p class="activity-meta">დონე: [დონე] · განრიგი: [განრიგი]</p>
+          </article>
+
+          <article class="activity-card reveal" data-category="workshop">
+            <div class="activity-top">
+              <span class="activity-number">04</span>
+              <span class="activity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 20V6h16v14H4Z" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M8 10h8M8 14h5" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="14.5" y="12.5" width="2.5" height="2.5" fill="var(--color-yellow)"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="activity-title">ვორქშოპები და ინჟინერული ამოცანები</h3>
+            <p class="activity-text">
+              თემატური პრაქტიკული სესიები, გუნდური ტექნიკური დავალებები და პროექტების პრეზენტაციის კულტურა.
+            </p>
+            <p class="activity-meta">დონე: [დონე] · განრიგი: [განრიგი]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ქრონოლოგიური სასწავლო ციკლი ======================== -->
+    <section class="section" aria-labelledby="cycle-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index"><span class="index-badge">02</span>ქრონოლოგია</span>
+          <h2 class="section-title" id="cycle-title">სასწავლო ციკლის ეტაპები</h2>
+        </div>
+
+        <!-- ჩასანაცვლებელი: სურვილის შემთხვევაში დაამატეთ სეზონების ან თვეების რეალური ვადები -->
+        <div class="stages-grid">
+          <article class="stage-item reveal">
+            <span class="stage-step">01 · [პერიოდი]</span>
+            <h3 class="stage-title">საბაზისო გაცნობა</h3>
+            <p class="stage-text">სახელოსნოს უსაფრთხოება, ინსტრუმენტების გამოყენება და საწყისი სქემები.</p>
+          </article>
+
+          <article class="stage-item reveal">
+            <span class="stage-step">02 · [პერიოდი]</span>
+            <h3 class="stage-title">პრაქტიკული მოდულები</h3>
+            <p class="stage-text">სენსორების, ძრავებისა და მიკროკონტროლერების მართვის დავალებები.</p>
+          </article>
+
+          <article class="stage-item reveal">
+            <span class="stage-step">03 · [პერიოდი]</span>
+            <h3 class="stage-title">გუნდური პროექტი</h3>
+            <p class="stage-text">დამოუკიდებელი პროტოტიპის დაგეგმვა, აწყობა და ეტაპობრივი გაუმჯობესება.</p>
+          </article>
+
+          <article class="stage-item reveal">
+            <span class="stage-step">04 · [პერიოდი]</span>
+            <h3 class="stage-title">შეჯამება და ჩვენება</h3>
+            <p class="stage-text">მზა ნამუშევრების ტესტირება, დოკუმენტაცია და პრეზენტაცია.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== საერთო ფუტერი ======================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--light" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+          </a>
+          <p class="footer-tagline">საგანმანათლებლო რობოტიკისა და ინჟინერიის კლუბი საქართველოში.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
+          <a href="index.html">მთავარი</a>
+          <a href="about.html">ჩვენ შესახებ</a>
+          <a href="activities.html">აქტივობები</a>
+          <a href="projects.html">პროექტები</a>
+          <a href="gallery.html">გალერეა</a>
+          <a href="contact.html">კონტაქტი</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> RoboLab N9. ყველა უფლება დაცულია.</p>
+        <p class="footer-note">საქართველო</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

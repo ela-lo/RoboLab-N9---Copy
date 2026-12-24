@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RoboLab N9-ის მოსწავლეთა ინჟინერული პროექტები და პროტოტიპები.">
+  <title>პროექტები — RoboLab N9</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">გადასვლა მთავარ შინაარსზე</a>
+
+  <!-- ======================== საერთო ჰედერი ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="RoboLab N9 — მთავარი გვერდი">
+        <img
+          class="brand-logo"
+          src="images/logo/რობოლაბის ტექნოლოგიური ემბლემა.png"
+          alt="RoboLab N9 ლოგო"
+          width="1254"
+          height="1254"
+          decoding="async"
+        >
+        <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="ნავიგაციის გახსნა"
+      >
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="მთავარი ნავიგაცია">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">მთავარი</a></li>
+          <li><a class="nav-link" href="about.html">ჩვენ შესახებ</a></li>
+          <li><a class="nav-link" href="activities.html">აქტივობები</a></li>
+          <li><a class="nav-link is-active" href="projects.html" aria-current="page">პროექტები</a></li>
+          <li><a class="nav-link" href="gallery.html">გალერეა</a></li>
+          <li><a class="nav-link nav-link--contact" href="contact.html">კონტაქტი</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== გვერდის სათაური ======================== -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <div>
+          <span class="section-index"><span class="index-badge">03</span>პროექტები</span>
+          <h1 class="page-hero-title" id="page-title">მოსწავლეთა ინჟინერული პროექტები</h1>
+        </div>
+        <p class="page-hero-lead">
+          დააკლიკეთ ნებისმიერ ბარათზე პროექტის დეტალური ხედის გასახსნელად.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================== პროექტების კატალოგი ======================== -->
+    <section class="section" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index"><span class="index-badge">01</span>კატალოგი</span>
+            <h2 class="section-title" id="catalog-title">პროტოტიპები და ნამუშევრები</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="პროექტების ფილტრი" data-filter-target="projects-grid">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">ყველა</button>
+            <button class="filter-btn" type="button" data-filter="robotics" aria-pressed="false">რობოტიკა</button>
+            <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">ავტომატიზაცია</button>
+            <button class="filter-btn" type="button" data-filter="electronics" aria-pressed="false">ელექტრონიკა</button>
+          </div>
+        </div>
+
+        <!-- ჩასანაცვლებელი: შეცვალეთ პროექტის სათაური, აღწერა, data-modal-* ატრიბუტები და სურათები images/ საქაღალდიდან -->
+        <div class="projects-grid" id="projects-grid">
+          <article
+            class="project-card reveal"
+            data-category="robotics"
+            data-modal-type="project"
+            data-modal-image="images/project-arm.jpg"
+            data-modal-alt="მექანიკური მანიპულატორის პროტოტიპი ალუმინის კონსტრუქციით"
+            data-modal-tag="რობოტიკა"
+            data-modal-title="მექანიკური მანიპულატორის პროტოტიპი"
+            data-modal-description="მრავალღერძიანი მექანიკური სისტემის დიზაინი, კონსტრუქციული აწყობა და მოძრაობის კოორდინაციის საბაზისო მართვა. დეტალური ტექნიკური მონაცემები: [აღწერა]."
+            data-modal-meta="ავტორები: [ავტორები] · წელი: [წელი]"
+          >
+            <div class="media-frame media-frame--card">
+              <img
+                src="images/project-arm.jpg"
+                alt="ალუმინის კონსტრუქციის მექანიკური მანიპულატორის პროტოტიპი"
+                width="1024"
+                height="768"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="tag">რობოტიკა</span>
+                <span class="project-code">01</span>
+              </div>
+              <h3 class="project-title">მექანიკური მანიპულატორის პროტოტიპი</h3>
+              <p class="project-summary">
+                მრავალღერძიანი მექანიკური სისტემის დიზაინი და მოძრაობის კოორდინაცია.
+              </p>
+              <button class="project-trigger" type="button">
+                დეტალურად
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-category="automation"
+            data-modal-type="project"
+            data-modal-image="images/project-rover.jpg"
+            data-modal-alt="ავტონომიური ოთხთვლიანი პლატფორმის პროტოტიპი სენსორით"
+            data-modal-tag="ავტომატიზაცია"
+            data-modal-title="ავტონომიური მობილური პლატფორმა"
+            data-modal-description="სენსორული მოდულებით აღჭურვილი მობილური შასის დაპროექტება, მართვის ლოგიკა და ტესტირების ეტაპები. დეტალური ტექნიკური მონაცემები: [აღწერა]."
+            data-modal-meta="ავტორები: [ავტორები] · წელი: [წელი]"
+          >
+            <div class="media-frame media-frame--card">
+              <img
+                src="images/project-rover.jpg"
+                alt="ოთხთვლიანი ავტონომიური პლატფორმის პროტოტიპი ლაბორატორიის მაგიდაზე"
+                width="1024"
+                height="768"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="tag">ავტომატიზაცია</span>
+                <span class="project-code">02</span>
+              </div>
+              <h3 class="project-title">ავტონომიური მობილური პლატფორმა</h3>
+              <p class="project-summary">
+                სენსორული მოდულებით აღჭურვილი მობილური შასის დაპროექტება და მართვა.
+              </p>
+              <button class="project-trigger" type="button">
+                დეტალურად
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-category="electronics"
+            data-modal-type="project"
+            data-modal-image="images/project-pcb.jpg"
+            data-modal-alt="მუქი მწვანე ბეჭდური პლატა ელექტრონული კომპონენტებით"
+            data-modal-tag="ელექტრონიკა"
+            data-modal-title="სენსორული მართვის ბეჭდური დაფა"
+            data-modal-description="მართვის ელექტრონული მოდულის სქემატური დაგეგმვა, კომპონენტების განლაგება და საბაზისო გაზომვები. დეტალური ტექნიკური მონაცემები: [აღწერა]."
+            data-modal-meta="ავტორები: [ავტორები] · წელი: [წელი]"
+          >
+            <div class="media-frame media-frame--card">
+              <img
+                src="images/project-pcb.jpg"
+                alt="მუქი მწვანე ბეჭდური პლატა და ზუსტი ელექტრონული პინცეტი სამუშაო მაგიდაზე"
+                width="1024"
+                height="768"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="tag">ელექტრონიკა</span>
+                <span class="project-code">03</span>
+              </div>
+              <h3 class="project-title">სენსორული მართვის ბეჭდური დაფა</h3>
+              <p class="project-summary">
+                მართვის ელექტრონული მოდულის სქემატური დაგეგმვა და ტესტირება.
+              </p>
+              <button class="project-trigger" type="button">
+                დეტალურად
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ქვედა მოწოდების ზოლი ======================== -->
+    <section class="section section--tinted" aria-label="გალერეასა და კონტაქტზე გადასვლა">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2 class="cta-band-title">იხილეთ სამუშაო პროცესის კადრები</h2>
+            <p class="cta-band-text">დაათვალიერეთ ფოტო და ვიდეო გალერეა ან დაგვიკავშირდით დეტალური ინფორმაციისთვის.</p>
+          </div>
+          <div class="cta-band-actions">
+            <a class="btn btn--primary" href="gallery.html">
+              გალერეა
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="btn btn--quiet" href="contact.html">კონტაქტი</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== საერთო ფუტერი ======================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--light" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+          </a>
+          <p class="footer-tagline">საგანმანათლებლო რობოტიკისა და ინჟინერიის კლუბი საქართველოში.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
+          <a href="index.html">მთავარი</a>
+          <a href="about.html">ჩვენ შესახებ</a>
+          <a href="activities.html">აქტივობები</a>
+          <a href="projects.html">პროექტები</a>
+          <a href="gallery.html">გალერეა</a>
+          <a href="contact.html">კონტაქტი</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> RoboLab N9. ყველა უფლება დაცულია.</p>
+        <p class="footer-note">საქართველო</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== პროექტის დეტალური ფანჯარა ======================== -->
+  <div
+    class="modal"
+    id="media-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="document">
+      <button
+        class="modal-close"
+        type="button"
+        data-modal-close
+        aria-label="ფანჯრის დახურვა"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="">
+        <div class="modal-nav" id="modal-gallery-nav" hidden>
+          <button class="modal-nav-btn" type="button" id="modal-prev" aria-label="წინა ფოტო">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M12.5 5l-5 5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+            </svg>
+          </button>
+          <button class="modal-nav-btn" type="button" id="modal-next" aria-label="შემდეგი ფოტო">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M7.5 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <span class="tag" id="modal-tag" hidden></span>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-description" id="modal-description"></p>
+        <p class="modal-meta" id="modal-meta" hidden></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

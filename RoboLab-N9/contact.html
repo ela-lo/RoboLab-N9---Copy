@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RoboLab N9-ის საკონტაქტო ინფორმაცია და მდებარეობა.">
+  <title>კონტაქტი — RoboLab N9</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">გადასვლა მთავარ შინაარსზე</a>
+
+  <!-- ======================== საერთო ჰედერი ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="RoboLab N9 — მთავარი გვერდი">
+        <img
+          class="brand-logo"
+          src="images/logo/რობოლაბის ტექნოლოგიური ემბლემა.png"
+          alt="RoboLab N9 ლოგო"
+          width="1254"
+          height="1254"
+          decoding="async"
+        >
+        <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="ნავიგაციის გახსნა"
+      >
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="მთავარი ნავიგაცია">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">მთავარი</a></li>
+          <li><a class="nav-link" href="about.html">ჩვენ შესახებ</a></li>
+          <li><a class="nav-link" href="activities.html">აქტივობები</a></li>
+          <li><a class="nav-link" href="projects.html">პროექტები</a></li>
+          <li><a class="nav-link" href="gallery.html">გალერეა</a></li>
+          <li><a class="nav-link nav-link--contact is-active" href="contact.html" aria-current="page">კონტაქტი</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== გვერდის სათაური ======================== -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <div>
+          <span class="section-index"><span class="index-badge">05</span>კონტაქტი</span>
+          <h1 class="page-hero-title" id="page-title">დაგვიკავშირდით</h1>
+        </div>
+        <p class="page-hero-lead">
+          საკონტაქტო ინფორმაცია, სამუშაო საათები და კლუბის მდებარეობა.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================== საკონტაქტო ბლოკი და მდებარეობა ======================== -->
+    <section class="section" aria-labelledby="contact-details-title">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro reveal">
+            <h2 class="section-title" id="contact-details-title" style="margin-bottom: 1.25rem;">საკონტაქტო არხები</h2>
+            <p class="contact-lead">
+              თუ გსურთ მეტი გაიგოთ RoboLab N9-ის საქმიანობის, სამუშაო მიმართულებების ან თანამშრომლობის შესახებ,
+              მოგვმართეთ მითითებული არხებით.
+            </p>
+            <p class="body-text">
+              ვიზიტის დაგეგმვა შესაძლებელია წინასწარი შეთანხმებით სამუშაო საათებში.
+            </p>
+          </div>
+
+          <!-- ჩასანაცვლებელი: შეავსეთ რეალური მისამართი, ტელეფონი, ელ. ფოსტა (და data-copy მნიშვნელობები) და სამუშაო საათები -->
+          <div class="contact-card reveal">
+            <span class="accent-rule" aria-hidden="true"></span>
+            <dl class="contact-list">
+              <div class="contact-row">
+                <dt class="contact-label">მისამართი</dt>
+                <dd class="contact-value">[მისამართი]</dd>
+              </div>
+
+              <div class="contact-row">
+                <dt class="contact-label">ტელეფონი</dt>
+                <dd class="contact-value contact-value--copy">
+                  <span>[ტელეფონის ნომერი]</span>
+                  <button
+                    class="copy-btn"
+                    type="button"
+                    data-copy="[ტელეფონის ნომერი]"
+                    aria-label="ტელეფონის ნომრის კოპირება"
+                  >
+                    კოპირება
+                  </button>
+                </dd>
+              </div>
+
+              <div class="contact-row">
+                <dt class="contact-label">ელ. ფოსტა</dt>
+                <dd class="contact-value contact-value--copy">
+                  <span>[ელ. ფოსტა]</span>
+                  <button
+                    class="copy-btn"
+                    type="button"
+                    data-copy="[ელ. ფოსტა]"
+                    aria-label="ელ. ფოსტის კოპირება"
+                  >
+                    კოპირება
+                  </button>
+                </dd>
+              </div>
+
+              <div class="contact-row">
+                <dt class="contact-label">სამუშაო საათები</dt>
+                <dd class="contact-value">[სამუშაო საათები]</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <!-- მდებარეობის ბლოკი — სურვილის შემთხვევაში ქვემოთ შეგიძლიათ დაამატოთ უფასო რუკის ბმული -->
+        <div class="location-card reveal" aria-label="კლუბის მდებარეობა">
+          <div class="location-main">
+            <div class="location-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z" stroke="currentColor" stroke-width="1.6"/>
+                <circle cx="12" cy="11" r="2.2" fill="currentColor"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="location-title">მდებარეობა</h2>
+              <p class="location-address">[ქალაქი, ქუჩა, ნომერი]</p>
+            </div>
+          </div>
+
+          <a class="btn btn--quiet" href="about.html">გაიგე მეტი კლუბზე</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== საერთო ფუტერი ======================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--light" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+          </a>
+          <p class="footer-tagline">საგანმანათლებლო რობოტიკისა და ინჟინერიის კლუბი საქართველოში.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
+          <a href="index.html">მთავარი</a>
+          <a href="about.html">ჩვენ შესახებ</a>
+          <a href="activities.html">აქტივობები</a>
+          <a href="projects.html">პროექტები</a>
+          <a href="gallery.html">გალერეა</a>
+          <a href="contact.html">კონტაქტი</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> RoboLab N9. ყველა უფლება დაცულია.</p>
+        <p class="footer-note">საქართველო</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

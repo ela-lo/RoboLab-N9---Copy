@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="დაალაგე ალგორითმი — RoboLab N9-ის საგანმანათლებლო თამაში ბავშვებისთვის.">
+  <title>დაალაგე ალგორითმი — RoboLab N9</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">გადასვლა მთავარ შინაარსზე</a>
+
+  <!-- ======================== საერთო ჰედერი ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="RoboLab N9 — მთავარი გვერდი">
+        <img class="brand-logo" src="images/logo/რობოლაბის ტექნოლოგიური ემბლემა.png" alt="RoboLab N9 ლოგო" width="1254"
+          height="1254" decoding="async">
+        <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="ნავიგაციის გახსნა">
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="მთავარი ნავიგაცია">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">მთავარი</a></li>
+          <li><a class="nav-link" href="about.html">ჩვენ შესახებ</a></li>
+          <li><a class="nav-link" href="activities.html">აქტივობები</a></li>
+          <li><a class="nav-link" href="projects.html">პროექტები</a></li>
+          <li><a class="nav-link" href="gallery.html">გალერეა</a></li>
+          <li><a class="nav-link is-active" href="games.html">თამაშები</a></li>
+          <li><a class="nav-link nav-link--contact" href="contact.html">კონტაქტი</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== თამაშის სათაური ======================== -->
+    <section class="page-hero games-hero" aria-labelledby="page-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <div>
+          <span class="games-hero-badge">🧩 ლოგიკა და თანმიმდევრობა</span>
+          <h1 class="page-hero-title" id="page-title">დაალაგე ალგორითმი</h1>
+        </div>
+        <p class="page-hero-lead">
+          გადააადგილე ფერადი ბარათები სწორი თანმიმდევრობით და შეადგინე გამართული ალგორითმი ყოველდღიური დავალებებისთვის!
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================== სათამაშო სივრცე ======================== -->
+    <section class="section section--tinted algo-page-section" aria-label="დაალაგე ალგორითმის სათამაშო დაფა">
+      <div class="container">
+        <div class="maze-topbar">
+          <a class="maze-back-link" href="games.html">
+            ← თამაშების გვერდზე დაბრუნება
+          </a>
+
+          <div class="maze-level-pills" id="algo-level-pills" aria-label="ტურების არჩევა"></div>
+        </div>
+
+        <div class="algo-progress-strip">
+          <div class="algo-progress-info">
+            <span class="maze-level-badge" id="algo-level-badge">ტური 1 / 8</span>
+            <span class="algo-progress-stat" id="algo-progress-count">დასრულებული ტურები: 0 / 8</span>
+          </div>
+          <div class="algo-progress-bar-wrap" aria-hidden="true">
+            <div class="algo-progress-bar-fill" id="algo-progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="algo-board-card">
+          <div class="algo-task-banner">
+            <span class="algo-task-icon" id="algo-task-icon" aria-hidden="true">🪥</span>
+            <div>
+              <h2 class="algo-task-title" id="algo-task-title">კბილების გახეხვა</h2>
+              <p class="algo-task-desc" id="algo-task-desc">დაალაგე ნაბიჯები სწორი თანმიმდევრობით.</p>
+            </div>
+          </div>
+
+          <p class="algo-list-hint">
+            გადაათრიე ბარათები მაუსით ან გამოიყენე ↑ / ↓ ისრები სწორი რიგის შესადგენად:
+          </p>
+
+          <ul class="algo-cards-list" id="algo-cards-list" aria-label="ალგორითმის ნაბიჯები"></ul>
+
+          <div class="algo-controls-row">
+            <button class="btn game-start-btn" type="button" id="algo-check-btn">
+              პასუხის შემოწმება
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10.5L8.2 14.2L15.5 6.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="maze-secondary-btn" type="button" id="algo-reset-btn">თავიდან დაწყება</button>
+          </div>
+
+          <div class="maze-feedback" id="algo-feedback" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== საერთო ფუტერი ======================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--light" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+          </a>
+          <p class="footer-tagline">საგანმანათლებლო რობოტიკისა და ინჟინერიის კლუბი საქართველოში.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
+          <a href="index.html">მთავარი</a>
+          <a href="about.html">ჩვენ შესახებ</a>
+          <a href="activities.html">აქტივობები</a>
+          <a href="projects.html">პროექტები</a>
+          <a href="gallery.html">გალერეა</a>
+          <a href="games.html">თამაშები</a>
+          <a href="contact.html">კონტაქტი</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> RoboLab N9. ყველა უფლება დაცულია.</p>
+        <p class="footer-note">საქართველო</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+  <script src="js/algorithm.js" defer></script>
+</body>
+
+</html>

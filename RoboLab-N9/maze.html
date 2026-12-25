@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="რობოტის ლაბირინთი — RoboLab N9-ის საგანმანათლებლო თამაში ბავშვებისთვის.">
+  <title>რობოტის ლაბირინთი — RoboLab N9</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">გადასვლა მთავარ შინაარსზე</a>
+
+  <!-- ======================== საერთო ჰედერი ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="RoboLab N9 — მთავარი გვერდი">
+        <img class="brand-logo" src="images/logo/რობოლაბის ტექნოლოგიური ემბლემა.png" alt="RoboLab N9 ლოგო" width="1254"
+          height="1254" decoding="async">
+        <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="ნავიგაციის გახსნა">
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="მთავარი ნავიგაცია">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">მთავარი</a></li>
+          <li><a class="nav-link" href="about.html">ჩვენ შესახებ</a></li>
+          <li><a class="nav-link" href="activities.html">აქტივობები</a></li>
+          <li><a class="nav-link" href="projects.html">პროექტები</a></li>
+          <li><a class="nav-link" href="gallery.html">გალერეა</a></li>
+          <li><a class="nav-link is-active" href="games.html">თამაშები</a></li>
+          <li><a class="nav-link nav-link--contact" href="contact.html">კონტაქტი</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== თამაშის სათაური ======================== -->
+    <section class="page-hero games-hero" aria-labelledby="page-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <div>
+          <span class="games-hero-badge">🤖 ინტერაქტიული თამაში</span>
+          <h1 class="page-hero-title" id="page-title">რობოტის ლაბირინთი</h1>
+        </div>
+        <p class="page-hero-lead">
+          შეადგინე მოძრაობის ბრძანებები, აარიდე რობოტი დაბრკოლებებს და მიიყვანე ოქროს ვარსკვლავამდე!
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================== სათამაშო სივრცე ======================== -->
+    <section class="section section--tinted maze-page-section" aria-label="რობოტის ლაბირინთის სათამაშო დაფა">
+      <div class="container">
+        <div class="maze-topbar">
+          <a class="maze-back-link" href="games.html">
+            ← თამაშების გვერდზე დაბრუნება
+          </a>
+
+          <div class="maze-level-pills" id="maze-level-pills" aria-label="ტურების არჩევა"></div>
+        </div>
+
+        <div class="maze-layout">
+          <!-- ლაბირინთის დაფა -->
+          <div class="maze-board-card">
+            <div class="maze-level-header">
+              <span class="maze-level-badge" id="maze-level-badge">ტური 1 / 5</span>
+              <h2 class="maze-level-name" id="maze-level-name">პირველი ნაბიჯები</h2>
+            </div>
+            <p class="maze-level-desc" id="maze-level-desc">
+              დაეხმარე რობოტს მარტივი გზით მივიდეს ოქროს ვარსკვლავამდე.
+            </p>
+
+            <div class="maze-grid-wrap">
+              <div class="maze-grid-inner" id="maze-grid" role="grid" aria-label="ლაბირინთის ბადე"></div>
+              <div class="maze-robot-layer" aria-hidden="true">
+                <div class="maze-robot" id="maze-robot">
+                  <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="40" y1="6" x2="40" y2="18" stroke="#0F1E2E" stroke-width="3.5" stroke-linecap="round" />
+                    <circle cx="40" cy="6" r="5" fill="#F2C200" stroke="#0F1E2E" stroke-width="2.5" />
+                    <rect x="8" y="28" width="9" height="18" rx="4.5" fill="#14B8A6" stroke="#0F1E2E" stroke-width="2.5" />
+                    <rect x="63" y="28" width="9" height="18" rx="4.5" fill="#14B8A6" stroke="#0F1E2E" stroke-width="2.5" />
+                    <rect x="15" y="16" width="50" height="38" rx="14" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="3.2" />
+                    <rect x="22" y="23" width="36" height="24" rx="8" fill="#0F1E2E" />
+                    <circle cx="32" cy="33" r="4" fill="#38BDF8" />
+                    <circle cx="48" cy="33" r="4" fill="#38BDF8" />
+                    <path d="M33 41C36 44 44 44 47 41" stroke="#F2C200" stroke-width="2.6" stroke-linecap="round" />
+                    <rect x="21" y="55" width="38" height="16" rx="7" fill="#38BDF8" stroke="#0F1E2E" stroke-width="2.8" />
+                    <circle cx="40" cy="63" r="4" fill="#F2C200" />
+                    <rect x="24" y="71" width="11" height="6" rx="3" fill="#0F1E2E" />
+                    <rect x="45" y="71" width="11" height="6" rx="3" fill="#0F1E2E" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- მართვის პანელი -->
+          <div class="maze-controls-card">
+            <h2 class="maze-controls-title">1. აირჩიე მოძრაობის ბრძანებები</h2>
+            <div class="maze-dir-pad" role="group" aria-label="მიმართულების ღილაკები">
+              <button class="maze-dir-btn" type="button" data-dir="up">↑ წინ</button>
+              <button class="maze-dir-btn" type="button" data-dir="down">↓ უკან</button>
+              <button class="maze-dir-btn" type="button" data-dir="left">← მარცხნივ</button>
+              <button class="maze-dir-btn" type="button" data-dir="right">→ მარჯვნივ</button>
+            </div>
+
+            <div class="maze-sequence-header">
+              <h2 class="maze-controls-title" style="margin-bottom: 0;">2. შენი ბრძანებების რიგი</h2>
+              <span class="maze-sequence-count" id="maze-sequence-count">ბრძანებები: 0</span>
+            </div>
+            <div class="maze-sequence-box" id="maze-sequence-box" aria-live="polite">
+              <p class="maze-sequence-empty">დააჭირე მიმართულების ღილაკებს ბრძანებების დასამატებლად.</p>
+            </div>
+
+            <div class="maze-actions-row">
+              <button class="btn game-start-btn maze-run-btn" type="button" id="maze-run-btn">
+                გაშვება
+                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M6.5 4.8L15.2 10L6.5 15.2V4.8Z" fill="currentColor" />
+                </svg>
+              </button>
+              <button class="maze-secondary-btn" type="button" id="maze-clear-btn">გასუფთავება</button>
+              <button class="maze-secondary-btn" type="button" id="maze-reset-btn">თავიდან დაწყება</button>
+            </div>
+
+            <div class="maze-feedback" id="maze-feedback" role="status" aria-live="polite" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== საერთო ფუტერი ======================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--light" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+          </a>
+          <p class="footer-tagline">საგანმანათლებლო რობოტიკისა და ინჟინერიის კლუბი საქართველოში.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
+          <a href="index.html">მთავარი</a>
+          <a href="about.html">ჩვენ შესახებ</a>
+          <a href="activities.html">აქტივობები</a>
+          <a href="projects.html">პროექტები</a>
+          <a href="gallery.html">გალერეა</a>
+          <a href="games.html">თამაშები</a>
+          <a href="contact.html">კონტაქტი</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> RoboLab N9. ყველა უფლება დაცულია.</p>
+        <p class="footer-note">საქართველო</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+  <script src="js/maze.js" defer></script>
+</body>
+
+</html>

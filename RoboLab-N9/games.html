@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RoboLab N9-ის საბავშვო, საგანმანათლებლო და ლოგიკური თამაშების პორტალი.">
+  <title>თამაშები — RoboLab N9</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">გადასვლა მთავარ შინაარსზე</a>
+
+  <!-- ======================== საერთო ჰედერი ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="RoboLab N9 — მთავარი გვერდი">
+        <img class="brand-logo" src="images/logo/რობოლაბის ტექნოლოგიური ემბლემა.png" alt="RoboLab N9 ლოგო" width="1254"
+          height="1254" decoding="async">
+        <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="ნავიგაციის გახსნა">
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="მთავარი ნავიგაცია">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">მთავარი</a></li>
+          <li><a class="nav-link" href="about.html">ჩვენ შესახებ</a></li>
+          <li><a class="nav-link" href="activities.html">აქტივობები</a></li>
+          <li><a class="nav-link" href="projects.html">პროექტები</a></li>
+          <li><a class="nav-link" href="gallery.html">გალერეა</a></li>
+          <li><a class="nav-link is-active" href="games.html" aria-current="page">თამაშები</a></li>
+          <li><a class="nav-link nav-link--contact" href="contact.html">კონტაქტი</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== სახალისო თამაშების ჰედერი ======================== -->
+    <section class="page-hero games-hero" aria-labelledby="page-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <div>
+          <span class="games-hero-badge">🎮 RoboLab N9 სათამაშო პორტალი</span>
+          <h1 class="page-hero-title" id="page-title">ითამაშე, იფიქრე და აღმოაჩინე რობოტიკა!</h1>
+        </div>
+        <p class="page-hero-lead">
+          აირჩიე შენი საყვარელი თამაში, დაეხმარე რობოტს დავალებების შესრულებაში და გახდი ნამდვილი პატარა ინჟინერი.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================== თამაშების კატალოგი ======================== -->
+    <section class="section section--tinted games-section" aria-labelledby="games-catalog-title">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index"><span class="index-badge">01</span>თამაშები</span>
+            <h2 class="section-title" id="games-catalog-title">აირჩიე თამაში და დაიწყე თავგადასავალი</h2>
+          </div>
+          <p class="section-intro">
+            ყოველი თამაში გასწავლის ლოგიკას, ყურადღებას და ალგორითმულ აზროვნებას მარტივად და სახალისოდ.
+          </p>
+        </div>
+
+        <!--
+          ახალი თამაშის დასამატებლად დააკოპირეთ ქვემოთ მოცემული <article class="game-card ... reveal"> ბლოკი
+          და შეცვალეთ ილუსტრაცია, ფერის კლასი, სათაური და აღწერა.
+        -->
+        <div class="games-grid" id="games-grid">
+          <!-- თამაში 01: რობოტის ლაბირინთი -->
+          <article class="game-card game-card--maze reveal" data-game="robot-maze">
+            <div class="game-visual" aria-hidden="true">
+              <svg viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="mazeBg" x1="0" y1="0" x2="480" y2="270" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#E0F2FE" />
+                    <stop offset="100%" stop-color="#BAE6FD" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="270" fill="url(#mazeBg)" />
+
+                <!-- ფერადი ლაბირინთის ბადე და კედლები -->
+                <rect x="28" y="24" width="424" height="222" rx="18" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="3" />
+                <path d="M98 24V246M168 24V246M238 24V246M308 24V246M378 24V246" stroke="#F0F9FF" stroke-width="2" />
+                <path d="M28 80H452M28 135H452M28 190H452" stroke="#F0F9FF" stroke-width="2" />
+
+                <!-- ლაბირინთის ფერადი ბლოკები / კედლები -->
+                <rect x="112" y="34" width="24" height="92" rx="10" fill="#0EA5E9" />
+                <rect x="112" y="102" width="112" height="24" rx="10" fill="#0EA5E9" />
+                <rect x="44" y="148" width="92" height="24" rx="10" fill="#14B8A6" />
+                <rect x="200" y="148" width="24" height="84" rx="10" fill="#14B8A6" />
+                <rect x="252" y="42" width="112" height="24" rx="10" fill="#38BDF8" />
+                <rect x="278" y="96" width="24" height="92" rx="10" fill="#0EA5E9" />
+                <rect x="336" y="148" width="98" height="24" rx="10" fill="#14B8A6" />
+
+                <!-- გასავლელი გზა წერტილებით -->
+                <path d="M72 78 H88 V196 H166 V76 H244 V212 H360 V112 H408" stroke="#F2C200" stroke-width="5"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 10" />
+
+                <!-- მიზანი: ოქროსფერი ვარსკვლავი -->
+                <circle cx="408" cy="96" r="24" fill="#FEF08A" />
+                <path
+                  d="M408 78L413.2 88.6L425 90.3L416.5 98.5L418.5 110.2L408 104.7L397.5 110.2L399.5 98.5L391 90.3L402.8 88.6L408 78Z"
+                  fill="#F2C200" stroke="#B45309" stroke-width="2" stroke-linejoin="round" />
+
+                <!-- საყვარელი რობოტი ლაბირინთში -->
+                <g transform="translate(38, 36)">
+                  <!-- ანტენა -->
+                  <line x1="34" y1="6" x2="34" y2="18" stroke="#0F1E2E" stroke-width="3" stroke-linecap="round" />
+                  <circle cx="34" cy="5" r="5" fill="#F2C200" stroke="#0F1E2E" stroke-width="2" />
+                  <!-- ყურები -->
+                  <rect x="6" y="26" width="8" height="16" rx="4" fill="#14B8A6" stroke="#0F1E2E" stroke-width="2" />
+                  <rect x="54" y="26" width="8" height="16" rx="4" fill="#14B8A6" stroke="#0F1E2E" stroke-width="2" />
+                  <!-- თავი -->
+                  <rect x="12" y="16" width="44" height="34" rx="12" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="3" />
+                  <!-- ეკრანი / სახე -->
+                  <rect x="18" y="22" width="32" height="22" rx="7" fill="#0F1E2E" />
+                  <!-- თვალები და ღიმილი -->
+                  <circle cx="27" cy="31" r="3.5" fill="#38BDF8" />
+                  <circle cx="41" cy="31" r="3.5" fill="#38BDF8" />
+                  <path d="M28 38C30 41 38 41 40 38" stroke="#F2C200" stroke-width="2.2" stroke-linecap="round" />
+                  <!-- ტანი -->
+                  <rect x="17" y="52" width="34" height="20" rx="8" fill="#38BDF8" stroke="#0F1E2E" stroke-width="2.5" />
+                  <circle cx="34" cy="62" r="4.5" fill="#F2C200" />
+                  <!-- ბორბლები -->
+                  <rect x="20" y="72" width="10" height="7" rx="3.5" fill="#0F1E2E" />
+                  <rect x="38" y="72" width="10" height="7" rx="3.5" fill="#0F1E2E" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="game-card-body">
+              <div class="game-card-top">
+                <span class="game-pill">🧭 ნავიგაცია</span>
+                <span class="game-card-number">01</span>
+              </div>
+              <h3 class="game-card-title">რობოტის ლაბირინთი</h3>
+              <p class="game-card-text">
+                გაუძეხი მხიარულ რობოტს ფერად ლაბირინთში, აარიდე კედლებს და მიიყვანე ოქროს ვარსკვლავამდე!
+              </p>
+              <div class="game-card-actions">
+                <a class="btn game-start-btn" href="maze.html">
+                  თამაშის დაწყება
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6.5 4.8L15.2 10L6.5 15.2V4.8Z" fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- თამაში 02: დაალაგე ალგორითმი -->
+          <article class="game-card game-card--algo reveal" data-game="sort-algorithm">
+            <div class="game-visual" aria-hidden="true">
+              <svg viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="algoBg" x1="0" y1="0" x2="480" y2="270" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#D1FAE5" />
+                    <stop offset="100%" stop-color="#A7F3D0" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="270" fill="url(#algoBg)" />
+
+                <!-- დეკორატიული ვარსკვლავები -->
+                <circle cx="56" cy="52" r="10" fill="#FFFFFF" opacity="0.65" />
+                <circle cx="426" cy="218" r="14" fill="#FFFFFF" opacity="0.55" />
+                <circle cx="412" cy="54" r="7" fill="#F2C200" />
+
+                <!-- კოდის ბლოკი 1 -->
+                <g transform="translate(56, 42)">
+                  <rect width="236" height="52" rx="14" fill="#10B981" stroke="#065F46" stroke-width="2.5" />
+                  <circle cx="28" cy="26" r="14" fill="#FFFFFF" />
+                  <text x="28" y="31" text-anchor="middle" fill="#065F46" font-family="IBM Plex Sans, sans-serif"
+                    font-size="15" font-weight="700">1</text>
+                  <rect x="54" y="18" width="110" height="16" rx="8" fill="#A7F3D0" />
+                  <path d="M192 26H212M205 19L212 26L205 33" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </g>
+
+                <!-- კოდის ბლოკი 2 -->
+                <g transform="translate(96, 108)">
+                  <rect width="256" height="52" rx="14" fill="#F2C200" stroke="#92400E" stroke-width="2.5" />
+                  <circle cx="28" cy="26" r="14" fill="#FFFFFF" />
+                  <text x="28" y="31" text-anchor="middle" fill="#92400E" font-family="IBM Plex Sans, sans-serif"
+                    font-size="15" font-weight="700">2</text>
+                  <rect x="54" y="18" width="128" height="16" rx="8" fill="#FEF3C7" />
+                  <path d="M214 18V34M207 27L214 34L221 27" stroke="#0F1E2E" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </g>
+
+                <!-- კოდის ბლოკი 3 -->
+                <g transform="translate(136, 174)">
+                  <rect width="276" height="52" rx="14" fill="#0EA5E9" stroke="#075985" stroke-width="2.5" />
+                  <circle cx="28" cy="26" r="14" fill="#FFFFFF" />
+                  <text x="28" y="31" text-anchor="middle" fill="#075985" font-family="IBM Plex Sans, sans-serif"
+                    font-size="15" font-weight="700">3</text>
+                  <rect x="54" y="18" width="142" height="16" rx="8" fill="#BAE6FD" />
+                  <circle cx="242" cy="26" r="12" fill="#FFFFFF" />
+                  <path d="M238 20L248 26L238 32V20Z" fill="#0EA5E9" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="game-card-body">
+              <div class="game-card-top">
+                <span class="game-pill">🧩 ნაბიჯ-ნაბიჯ</span>
+                <span class="game-card-number">02</span>
+              </div>
+              <h3 class="game-card-title">დაალაგე ალგორითმი</h3>
+              <p class="game-card-text">
+                დააწყვე ფერადი ბრძანებები სწორი თანმიმდევრობით და ასწავლე კომპიუტერს, რა გააკეთოს პირველად!
+              </p>
+              <div class="game-card-actions">
+                <a class="btn game-start-btn" href="algorithm.html">
+                  თამაშის დაწყება
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6.5 4.8L15.2 10L6.5 15.2V4.8Z" fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- თამაში 03: ლოგიკური თავსატეხები -->
+          <article class="game-card game-card--logic reveal" data-game="logic-puzzles">
+            <div class="game-visual" aria-hidden="true">
+              <svg viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="logicBg" x1="0" y1="0" x2="480" y2="270" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#EDE9FE" />
+                    <stop offset="100%" stop-color="#DDD6FE" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="270" fill="url(#logicBg)" />
+
+                <!-- ფაზლის ნაწილები -->
+                <g transform="translate(88, 48)">
+                  <!-- ზედა მარცხენა ფაზლი -->
+                  <path
+                    d="M16 0H84C84 14 104 14 104 0H136V44C150 44 150 66 136 66V102H0V16C0 7.2 7.2 0 16 0Z"
+                    fill="#8B5CF6" stroke="#4C1D95" stroke-width="2.5" />
+                  <!-- ზედა მარჯვენა ფაზლი -->
+                  <path
+                    d="M148 0H268C276.8 0 284 7.2 284 16V102H148V66C162 66 162 44 148 44V0Z"
+                    fill="#F2C200" stroke="#92400E" stroke-width="2.5" />
+                  <!-- ქვედა მარცხენა ფაზლი -->
+                  <path
+                    d="M0 112H136V174H16C7.2 174 0 166.8 0 158V112Z"
+                    fill="#10B981" stroke="#065F46" stroke-width="2.5" />
+                  <!-- ქვედა მარჯვენა ფაზლი (ოდნავ გამოწეული, ჩასასმელი) -->
+                  <g transform="translate(158, 114)">
+                    <rect width="126" height="62" rx="14" fill="#38BDF8" stroke="#075985" stroke-width="2.5" />
+                    <path d="M52 31L62 41L78 21" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </g>
+
+                  <!-- ნათურა / იდეის სიმბოლო -->
+                  <circle cx="66" cy="54" r="22" fill="#FFFFFF" opacity="0.92" />
+                  <path d="M66 40C59.4 40 54 45.4 54 52C54 56.5 56.5 60.4 60.2 62.4V66H71.8V62.4C75.5 60.4 78 56.5 78 52C78 45.4 72.6 40 66 40Z"
+                    fill="#F2C200" stroke="#92400E" stroke-width="2" />
+                  <line x1="61" y1="70" x2="71" y2="70" stroke="#92400E" stroke-width="2.5" stroke-linecap="round" />
+                </g>
+
+                <!-- პატარა ვარსკვლავები -->
+                <circle cx="412" cy="58" r="8" fill="#F2C200" />
+                <circle cx="52" cy="216" r="10" fill="#FFFFFF" opacity="0.7" />
+              </svg>
+            </div>
+
+            <div class="game-card-body">
+              <div class="game-card-top">
+                <span class="game-pill">💡 ტვინის ვარჯიში</span>
+                <span class="game-card-number">03</span>
+              </div>
+              <h3 class="game-card-title">ლოგიკური თავსატეხები</h3>
+              <p class="game-card-text">
+                ამოხსენი საინტერესო გამოცანები, დააკავშირე ფაზლები და იპოვე ყველაზე ჭკვიანური პასუხი!
+              </p>
+              <div class="game-card-actions">
+                <button class="btn game-start-btn" type="button" data-game-start="logic-puzzles">
+                  თამაშის დაწყება
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6.5 4.8L15.2 10L6.5 15.2V4.8Z" fill="currentColor" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- თამაში 04: იპოვე შეცდომა -->
+          <article class="game-card game-card--bug reveal" data-game="find-the-bug">
+            <div class="game-visual" aria-hidden="true">
+              <svg viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="bugBg" x1="0" y1="0" x2="480" y2="270" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFEDD5" />
+                    <stop offset="100%" stop-color="#FED7AA" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="270" fill="url(#bugBg)" />
+
+                <!-- კოდის ფანჯარა -->
+                <rect x="44" y="34" width="330" height="200" rx="18" fill="#0F1E2E" />
+                <circle cx="70" cy="56" r="6" fill="#F97316" />
+                <circle cx="90" cy="56" r="6" fill="#F2C200" />
+                <circle cx="110" cy="56" r="6" fill="#10B981" />
+
+                <!-- კოდის ხაზები -->
+                <rect x="68" y="84" width="136" height="14" rx="7" fill="#38BDF8" />
+                <rect x="216" y="84" width="84" height="14" rx="7" fill="#A7F3D0" />
+                <rect x="68" y="114" width="92" height="14" rx="7" fill="#F2C200" />
+                <rect x="172" y="114" width="130" height="14" rx="7" fill="#475569" />
+                <rect x="68" y="144" width="160" height="14" rx="7" fill="#F97316" />
+                <rect x="68" y="174" width="112" height="14" rx="7" fill="#38BDF8" />
+                <rect x="192" y="174" width="96" height="14" rx="7" fill="#8B5CF6" />
+
+                <!-- გამადიდებელი შუშა და მხიარული ხოჭო (Bug) -->
+                <g transform="translate(268, 74)">
+                  <circle cx="76" cy="76" r="62" fill="#FFFFFF" stroke="#F97316" stroke-width="6" />
+                  <line x1="122" y1="122" x2="158" y2="158" stroke="#9A3412" stroke-width="14"
+                    stroke-linecap="round" />
+
+                  <!-- საყვარელი ჭიამაია / Bug -->
+                  <g transform="translate(46, 44)">
+                    <!-- ფეხები -->
+                    <path d="M12 22L2 16M10 34L0 34M12 46L2 52" stroke="#0F1E2E" stroke-width="3"
+                      stroke-linecap="round" />
+                    <path d="M48 22L58 16M50 34L60 34M48 46L58 52" stroke="#0F1E2E" stroke-width="3"
+                      stroke-linecap="round" />
+                    <!-- ანტენები -->
+                    <path d="M24 14L18 4M36 14L42 4" stroke="#0F1E2E" stroke-width="2.5" stroke-linecap="round" />
+                    <!-- თავი -->
+                    <circle cx="30" cy="18" r="10" fill="#0F1E2E" />
+                    <circle cx="26.5" cy="16.5" r="2.2" fill="#FFFFFF" />
+                    <circle cx="33.5" cy="16.5" r="2.2" fill="#FFFFFF" />
+                    <!-- ტანი -->
+                    <ellipse cx="30" cy="38" rx="20" ry="22" fill="#EF4444" stroke="#0F1E2E" stroke-width="2.5" />
+                    <line x1="30" y1="18" x2="30" y2="60" stroke="#0F1E2E" stroke-width="2.5" />
+                    <circle cx="21" cy="32" r="3.5" fill="#0F1E2E" />
+                    <circle cx="39" cy="32" r="3.5" fill="#0F1E2E" />
+                    <circle cx="22" cy="46" r="3" fill="#0F1E2E" />
+                    <circle cx="38" cy="46" r="3" fill="#0F1E2E" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+
+            <div class="game-card-body">
+              <div class="game-card-top">
+                <span class="game-pill">🔍 დეტექტივი</span>
+                <span class="game-card-number">04</span>
+              </div>
+              <h3 class="game-card-title">იპოვე შეცდომა</h3>
+              <p class="game-card-text">
+                გახდი კოდის დეტექტივი! იპოვე დამალული შეცდომა და დაეხმარე რობოტს სწორად მუშაობაში.
+              </p>
+              <div class="game-card-actions">
+                <button class="btn game-start-btn" type="button" data-game-start="find-the-bug">
+                  თამაშის დაწყება
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6.5 4.8L15.2 10L6.5 15.2V4.8Z" fill="currentColor" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ქვედა მოწოდების ზოლი ======================== -->
+    <section class="section" aria-label="დაკავშირება">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2 class="cta-band-title">გაქვთ იდეა ახალი თამაშისთვის?</h2>
+            <p class="cta-band-text">გაგვიზიარეთ თქვენი მოსაზრება ან იხილეთ კლუბის პრაქტიკული პროექტები.</p>
+          </div>
+          <div class="cta-band-actions">
+            <a class="btn btn--primary" href="contact.html">
+              კონტაქტი
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+              </svg>
+            </a>
+            <a class="btn btn--quiet" href="projects.html">პროექტების ნახვა</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== საერთო ფუტერი ======================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--light" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">RoboLab <span class="brand-code">N9</span></span>
+          </a>
+          <p class="footer-tagline">საგანმანათლებლო რობოტიკისა და ინჟინერიის კლუბი საქართველოში.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
+          <a href="index.html">მთავარი</a>
+          <a href="about.html">ჩვენ შესახებ</a>
+          <a href="activities.html">აქტივობები</a>
+          <a href="projects.html">პროექტები</a>
+          <a href="gallery.html">გალერეა</a>
+          <a href="games.html">თამაშები</a>
+          <a href="contact.html">კონტაქტი</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> RoboLab N9. ყველა უფლება დაცულია.</p>
+        <p class="footer-note">საქართველო</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+
+</html>

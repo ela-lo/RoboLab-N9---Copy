@@ -3,6 +3,11 @@
    მინიმალისტური, პროფესიონალური საინჟინრო დიზაინი
    ========================================================================== */
 
+@import url('https://cdn.jsdelivr.net/npm/@fontsource/firago@4.5.1/400.css');
+@import url('https://cdn.jsdelivr.net/npm/@fontsource/firago@4.5.1/500.css');
+@import url('https://cdn.jsdelivr.net/npm/@fontsource/firago@4.5.1/700.css');
+@import url('https://cdn.jsdelivr.net/npm/@fontsource/firago@4.5.1/800.css');
+
 /* --------------------------------------------------------------------------
    1. დიზაინის ტოკენები (CSS Custom Properties)
    -------------------------------------------------------------------------- */
@@ -31,8 +36,8 @@
   --color-text-inverse-muted: #b7c2cc;
 
   /* ტიპოგრაფია */
-  --font-sans: 'Noto Sans Georgian', 'IBM Plex Sans', 'Sylfaen', 'Segoe UI', system-ui, -apple-system, sans-serif;
-  --font-latin: 'IBM Plex Sans', 'Noto Sans Georgian', system-ui, sans-serif;
+  --font-sans: 'FiraGO', 'Noto Sans Georgian', 'IBM Plex Sans', 'Sylfaen', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-latin: 'FiraGO', 'IBM Plex Sans', 'Noto Sans Georgian', system-ui, sans-serif;
 
   /* განლაგება და დაშორებები */
   --container-max: 1200px;
@@ -70,10 +75,31 @@ html {
 body {
   font-family: var(--font-sans);
   font-size: 16px;
+  font-weight: 400;
   line-height: 1.7;
   color: var(--color-text);
   background-color: var(--color-bg);
   overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.page-hero-title {
+  color: var(--color-navy);
+  font-weight: 700;
+}
+
+h1,
+.hero-title,
+.page-hero-title {
+  font-weight: 800;
+}
+
+strong,
+b {
+  font-weight: 700;
+  color: var(--color-navy);
 }
 
 body.modal-open {
@@ -196,7 +222,7 @@ code {
 
 .section-title {
   font-size: clamp(1.65rem, 3vw, 2.35rem);
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.28;
   letter-spacing: -0.015em;
   color: var(--color-navy);
@@ -205,11 +231,13 @@ code {
 .section-intro {
   max-width: 44ch;
   font-size: 0.96rem;
+  font-weight: 400;
   color: var(--color-text-muted);
 }
 
 .body-text {
   font-size: 0.98rem;
+  font-weight: 400;
   color: var(--color-text-muted);
   margin-bottom: 1rem;
 }
@@ -594,7 +622,7 @@ code {
 
 .hero-title {
   font-size: clamp(2rem, 4.4vw, 3.45rem);
-  font-weight: 600;
+  font-weight: 800;
   line-height: 1.18;
   letter-spacing: -0.02em;
   color: var(--color-navy);
@@ -607,6 +635,7 @@ code {
 
 .hero-description {
   font-size: 1rem;
+  font-weight: 400;
   line-height: 1.72;
   color: var(--color-text-muted);
   margin-bottom: 1.75rem;
@@ -655,54 +684,165 @@ code {
 
 .hero-banner-section {
   position: relative;
-  padding-top: clamp(1rem, 2.2vw, 1.75rem);
-  padding-bottom: clamp(0.75rem, 1.5vw, 1.15rem);
+  width: 100%;
+  padding: 0;
+  margin: 0;
   background-color: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 3px solid var(--color-yellow);
   overflow: hidden;
 }
 
-.hero-banner-section .hero-grid-bg {
-  height: 100%;
-}
-
-.hero-banner-container {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
 .hero-banner-figure {
-  width: fit-content;
-  max-width: 100%;
-  margin-inline: auto;
+  width: 100%;
+  margin: 0;
 }
 
 .hero-banner-frame {
   display: block;
-  max-width: 100%;
-  background-color: var(--color-bg);
-  border: 1px solid var(--color-border);
-  border-bottom: 3px solid var(--color-yellow);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-card);
+  width: 100%;
+  height: clamp(280px, 22vw, 300px);
+  max-height: 300px;
   overflow: hidden;
 }
 
 .hero-banner-img {
   display: block;
-  width: auto;
-  height: auto;
-  max-width: 100%;
-  max-height: 390px;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
 }
 
-.hero-caption--banner {
-  border-bottom: 0;
-  padding: 0.7rem 0.15rem 0;
+/* --------------------------------------------------------------------------
+   5.1 კლუბის აქტივობები სექცია (index.html)
+   -------------------------------------------------------------------------- */
+.club-activities-section {
+  padding-top: clamp(2.5rem, 4.5vw, 3.75rem);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.club-activities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.club-activity-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.club-activity-card::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background-color: var(--color-yellow);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 280ms var(--ease);
+}
+
+.club-activity-card:hover {
+  border-color: #7dd3fc;
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(15, 30, 46, 0.08);
+}
+
+.club-activity-card:hover::after {
+  transform: scaleX(1);
+}
+
+.club-activity-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.club-activity-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 360ms var(--ease);
+}
+
+.club-activity-card:hover .club-activity-media img {
+  transform: scale(1.04);
+}
+
+.club-activity-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 1rem;
+  color: var(--color-navy-soft);
+  text-align: center;
+}
+
+.club-activity-placeholder svg {
+  width: 34px;
+  height: 34px;
+  color: #0284c7;
+  opacity: 0.75;
+}
+
+.club-activity-placeholder span {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.club-activity-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 1.05rem 1.2rem;
+}
+
+.club-activity-title {
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--color-navy);
+}
+
+.club-activity-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.78rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  background-color: var(--color-yellow-soft);
+  border: 1px solid var(--color-yellow);
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color var(--transition), transform var(--transition);
+}
+
+.club-activity-card:hover .club-activity-action {
+  background-color: var(--color-yellow);
+  transform: translateX(2px);
 }
 
 .hero--compact {
@@ -2797,9 +2937,109 @@ code {
 }
 
 /* --------------------------------------------------------------------------
-   17. რესპონსიული წესები
+   17. აქტივობის დეტალური გვერდი (activity-catapult.html)
+   -------------------------------------------------------------------------- */
+.activity-detail-wrap {
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.activity-detail-card {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: clamp(1.5rem, 3.5vw, 2.75rem);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 2.5rem;
+}
+
+.activity-detail-prose {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.activity-detail-prose h3 {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  margin-top: 0.45rem;
+}
+
+.activity-detail-prose p {
+  font-size: 1.02rem;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--color-text);
+}
+
+.activity-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-left: 1.35rem;
+  margin: 0.25rem 0;
+}
+
+.activity-detail-list li {
+  font-size: 1.01rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--color-text);
+}
+
+.activity-photos-heading {
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  font-weight: 700;
+  color: var(--color-navy);
+  margin-bottom: 1.25rem;
+}
+
+.activity-photos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.activity-photo-btn {
+  display: block;
+  width: 100%;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0;
+  cursor: pointer;
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.activity-photo-btn:hover {
+  border-color: var(--color-yellow);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+}
+
+.activity-photo-btn img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 360ms var(--ease);
+}
+
+.activity-photo-btn:hover img {
+  transform: scale(1.03);
+}
+
+/* --------------------------------------------------------------------------
+   18. რესპონსიული წესები
    -------------------------------------------------------------------------- */
 @media (max-width: 1024px) {
+  .hero-banner-frame {
+    height: clamp(230px, 28vw, 250px);
+    max-height: 250px;
+  }
+
   .hero-content,
   .page-hero-inner {
     grid-template-columns: 1fr;
@@ -2820,7 +3060,9 @@ code {
 
   .projects-grid,
   .overview-grid,
-  .gallery-full-grid {
+  .gallery-full-grid,
+  .club-activities-grid,
+  .activity-photos-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -2932,6 +3174,11 @@ code {
 }
 
 @media (max-width: 640px) {
+  .hero-banner-frame {
+    height: clamp(180px, 36vw, 200px);
+    max-height: 200px;
+  }
+
   .brand-logo {
     height: 40px;
   }
@@ -2946,7 +3193,9 @@ code {
   .overview-grid,
   .gallery-full-grid,
   .stages-grid,
-  .games-grid {
+  .games-grid,
+  .club-activities-grid,
+  .activity-photos-grid {
     grid-template-columns: 1fr;
   }
 
